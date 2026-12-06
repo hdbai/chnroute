@@ -21,6 +21,7 @@ add list=dpbr-CT address=14.112.0.0/12
 add list=dpbr-CT address=14.134.0.0/15
 add list=dpbr-CT address=14.144.0.0/12
 add list=dpbr-CT address=14.208.0.0/12
+add list=dpbr-CT address=27.0.132.0/22
 add list=dpbr-CT address=27.0.204.0/22
 add list=dpbr-CT address=27.0.208.0/21
 add list=dpbr-CT address=27.16.0.0/12
@@ -73,6 +74,8 @@ add list=dpbr-CT address=43.227.64.0/21
 add list=dpbr-CT address=43.227.80.0/20
 add list=dpbr-CT address=43.227.140.0/22
 add list=dpbr-CT address=43.228.76.0/22
+add list=dpbr-CT address=43.229.49.0/24
+add list=dpbr-CT address=43.229.51.0/24
 add list=dpbr-CT address=43.229.184.0/23
 add list=dpbr-CT address=43.231.96.0/24
 add list=dpbr-CT address=43.231.99.0/24
@@ -612,7 +615,7 @@ add list=dpbr-CT address=103.244.59.0/24
 add list=dpbr-CT address=103.244.80.0/22
 add list=dpbr-CT address=103.244.232.0/22
 add list=dpbr-CT address=103.247.168.0/22
-add list=dpbr-CT address=103.248.154.0/23
+add list=dpbr-CT address=103.248.152.0/22
 add list=dpbr-CT address=103.249.244.0/22
 add list=dpbr-CT address=103.249.252.0/22
 add list=dpbr-CT address=103.252.36.0/22
@@ -1030,6 +1033,7 @@ add list=dpbr-CT address=120.136.184.0/22
 add list=dpbr-CT address=121.8.0.0/13
 add list=dpbr-CT address=121.32.0.0/14
 add list=dpbr-CT address=121.46.0.0/20
+add list=dpbr-CT address=121.46.16.0/22
 add list=dpbr-CT address=121.46.128.0/21
 add list=dpbr-CT address=121.46.141.0/24
 add list=dpbr-CT address=121.46.192.0/21
@@ -1082,7 +1086,6 @@ add list=dpbr-CT address=122.240.0.0/13
 add list=dpbr-CT address=122.248.48.0/21
 add list=dpbr-CT address=122.248.56.0/22
 add list=dpbr-CT address=123.49.192.0/23
-add list=dpbr-CT address=123.49.245.0/24
 add list=dpbr-CT address=123.52.0.0/14
 add list=dpbr-CT address=123.58.0.0/19
 add list=dpbr-CT address=123.58.224.0/19
@@ -1138,6 +1141,7 @@ add list=dpbr-CT address=125.213.32.0/20
 add list=dpbr-CT address=125.254.128.0/19
 add list=dpbr-CT address=125.254.168.0/21
 add list=dpbr-CT address=125.254.176.0/21
+add list=dpbr-CT address=138.252.118.0/24
 add list=dpbr-CT address=139.5.60.0/22
 add list=dpbr-CT address=139.9.144.0/20
 add list=dpbr-CT address=139.9.224.0/20
@@ -1214,6 +1218,7 @@ add list=dpbr-CT address=154.72.47.0/24
 add list=dpbr-CT address=155.126.176.0/23
 add list=dpbr-CT address=157.119.28.0/22
 add list=dpbr-CT address=157.119.172.0/22
+add list=dpbr-CT address=158.140.252.0/23
 add list=dpbr-CT address=158.140.255.0/24
 add list=dpbr-CT address=160.19.208.0/23
 add list=dpbr-CT address=160.19.210.0/24
@@ -1801,6 +1806,7 @@ add list=dpbr-CMCC address=39.128.0.0/10
 add list=dpbr-CMCC address=42.62.0.0/17
 add list=dpbr-CMCC address=43.193.65.0/24
 add list=dpbr-CMCC address=43.196.232.0/22
+add list=dpbr-CMCC address=43.226.236.0/24
 add list=dpbr-CMCC address=43.228.116.0/22
 add list=dpbr-CMCC address=43.231.32.0/22
 add list=dpbr-CMCC address=43.239.172.0/23
@@ -1879,6 +1885,7 @@ add list=dpbr-CMCC address=103.37.72.0/24
 add list=dpbr-CMCC address=103.40.12.0/22
 add list=dpbr-CMCC address=103.40.192.0/23
 add list=dpbr-CMCC address=103.45.160.0/22
+add list=dpbr-CMCC address=103.46.170.0/23
 add list=dpbr-CMCC address=103.52.176.0/23
 add list=dpbr-CMCC address=103.53.124.0/22
 add list=dpbr-CMCC address=103.59.116.0/22
@@ -1888,12 +1895,16 @@ add list=dpbr-CMCC address=103.82.224.0/22
 add list=dpbr-CMCC address=103.83.72.0/22
 add list=dpbr-CMCC address=103.84.170.0/23
 add list=dpbr-CMCC address=103.85.84.0/22
+add list=dpbr-CMCC address=103.85.172.0/22
+add list=dpbr-CMCC address=103.85.177.0/24
+add list=dpbr-CMCC address=103.85.178.0/23
 add list=dpbr-CMCC address=103.87.180.0/22
 add list=dpbr-CMCC address=103.95.68.0/22
 add list=dpbr-CMCC address=103.101.180.0/22
 add list=dpbr-CMCC address=103.110.132.0/22
 add list=dpbr-CMCC address=103.130.160.0/23
 add list=dpbr-CMCC address=103.143.228.0/23
+add list=dpbr-CMCC address=103.152.29.0/24
 add list=dpbr-CMCC address=103.192.0.0/22
 add list=dpbr-CMCC address=103.205.252.0/22
 add list=dpbr-CMCC address=103.208.12.0/22
@@ -3408,6 +3419,7 @@ add list=CNIP address=103.139.172.0/23
 add list=CNIP address=103.139.212.0/23
 add list=CNIP address=103.140.14.0/23
 add list=CNIP address=103.141.10.0/23
+add list=CNIP address=103.142.82.0/24
 add list=CNIP address=103.142.96.0/23
 add list=CNIP address=103.142.102.0/23
 add list=CNIP address=103.142.234.0/23
@@ -3595,6 +3607,7 @@ add list=CNIP address=103.232.166.0/23
 add list=CNIP address=103.233.4.0/22
 add list=CNIP address=103.233.52.0/22
 add list=CNIP address=103.233.128.0/22
+add list=CNIP address=103.233.136.0/24
 add list=CNIP address=103.233.138.0/24
 add list=CNIP address=103.233.162.0/23
 add list=CNIP address=103.233.228.0/22
@@ -3681,7 +3694,7 @@ add list=CNIP address=103.251.84.0/22
 add list=CNIP address=103.251.96.0/22
 add list=CNIP address=103.251.124.0/22
 add list=CNIP address=103.251.160.0/22
-add list=CNIP address=103.251.204.0/24
+add list=CNIP address=103.251.204.0/23
 add list=CNIP address=103.251.207.0/24
 add list=CNIP address=103.251.240.0/22
 add list=CNIP address=103.252.36.0/22
@@ -4683,6 +4696,7 @@ add list=CNIP address=123.4.0.0/14
 add list=CNIP address=123.8.0.0/13
 add list=CNIP address=123.49.192.0/22
 add list=CNIP address=123.49.231.0/24
+add list=CNIP address=123.49.232.0/24
 add list=CNIP address=123.49.240.0/24
 add list=CNIP address=123.49.242.0/23
 add list=CNIP address=123.49.245.0/24
@@ -4859,6 +4873,7 @@ add list=CNIP address=132.232.0.0/16
 add list=CNIP address=132.237.134.0/24
 add list=CNIP address=134.175.0.0/16
 add list=CNIP address=138.252.72.0/23
+add list=CNIP address=138.252.118.0/24
 add list=CNIP address=139.5.60.0/22
 add list=CNIP address=139.9.0.0/17
 add list=CNIP address=139.9.128.0/18
@@ -5198,6 +5213,7 @@ add list=CNIP address=163.181.242.0/23
 add list=CNIP address=163.181.244.0/22
 add list=CNIP address=163.181.248.0/21
 add list=CNIP address=163.204.0.0/16
+add list=CNIP address=163.223.72.0/23
 add list=CNIP address=163.223.178.0/23
 add list=CNIP address=163.227.40.0/23
 add list=CNIP address=163.228.0.0/16
@@ -5867,9 +5883,7 @@ add list=CNIP address=210.72.128.0/18
 add list=CNIP address=210.72.192.0/19
 add list=CNIP address=210.72.224.0/20
 add list=CNIP address=210.72.240.0/21
-add list=CNIP address=210.73.0.0/18
-add list=CNIP address=210.73.64.0/19
-add list=CNIP address=210.73.112.0/20
+add list=CNIP address=210.73.0.0/17
 add list=CNIP address=210.73.128.0/18
 add list=CNIP address=210.73.192.0/22
 add list=CNIP address=210.73.204.0/24
@@ -6197,13 +6211,7 @@ add list=CNIP address=219.158.128.0/17
 add list=CNIP address=219.159.0.0/16
 add list=CNIP address=219.216.0.0/13
 add list=CNIP address=219.224.0.0/13
-add list=CNIP address=219.232.0.0/18
-add list=CNIP address=219.232.64.0/20
-add list=CNIP address=219.232.80.0/22
-add list=CNIP address=219.232.85.0/24
-add list=CNIP address=219.232.86.0/23
-add list=CNIP address=219.232.88.0/21
-add list=CNIP address=219.232.96.0/19
+add list=CNIP address=219.232.0.0/17
 add list=CNIP address=219.232.144.0/24
 add list=CNIP address=219.232.160.0/19
 add list=CNIP address=219.232.192.0/19
@@ -8082,21 +8090,7 @@ add list=all_cn_ipv6 address=240a:a040::/26
 add list=all_cn_ipv6 address=240a:a080::/25
 add list=all_cn_ipv6 address=240a:a100::/24
 add list=all_cn_ipv6 address=240a:a200::/23
-add list=all_cn_ipv6 address=240a:a400::/25
-add list=all_cn_ipv6 address=240a:a480::/27
-add list=all_cn_ipv6 address=240a:a4a0::/28
-add list=all_cn_ipv6 address=240a:a4b0::/29
-add list=all_cn_ipv6 address=240a:a4b9::/32
-add list=all_cn_ipv6 address=240a:a4ba::/31
-add list=all_cn_ipv6 address=240a:a4bc::/30
-add list=all_cn_ipv6 address=240a:a4c0::/27
-add list=all_cn_ipv6 address=240a:a4e0::/31
-add list=all_cn_ipv6 address=240a:a4e2::/32
-add list=all_cn_ipv6 address=240a:a4e4::/30
-add list=all_cn_ipv6 address=240a:a4e8::/29
-add list=all_cn_ipv6 address=240a:a4f0::/28
-add list=all_cn_ipv6 address=240a:a500::/24
-add list=all_cn_ipv6 address=240a:a600::/23
+add list=all_cn_ipv6 address=240a:a400::/22
 add list=all_cn_ipv6 address=240a:a800::/31
 add list=all_cn_ipv6 address=240a:a804::/31
 add list=all_cn_ipv6 address=240a:a807::/32
@@ -8256,7 +8250,7 @@ add list=all_cn_ipv6 address=2a0e:4001:9000::/37
 add list=all_cn_ipv6 address=2a0e:4005:ff10::/48
 add list=all_cn_ipv6 address=2a0e:4005:ff20::/48
 add list=all_cn_ipv6 address=2a0e:4005:ffd0::/47
-add list=all_cn_ipv6 address=2a0e:4005:ffdd::/48
+add list=all_cn_ipv6 address=2a0e:4005:ffdc::/46
 add list=all_cn_ipv6 address=2a0e:4007:1::/48
 add list=all_cn_ipv6 address=2a0e:4007:2::/47
 add list=all_cn_ipv6 address=2a0e:4007:4::/48
@@ -8324,6 +8318,7 @@ add list=all_cn_ipv6 address=2a0f:1cc5:57fa::/47
 add list=all_cn_ipv6 address=2a0f:1cc5:57fc::/47
 add list=all_cn_ipv6 address=2a0f:1cc5:57ff::/48
 add list=all_cn_ipv6 address=2a0f:1cc5:5800::/47
+add list=all_cn_ipv6 address=2a0f:1cc5:6500::/40
 add list=all_cn_ipv6 address=2a0f:1cc6:b112::/48
 add list=all_cn_ipv6 address=2a0f:1cc6:b130::/48
 add list=all_cn_ipv6 address=2a0f:1cc6:b210::/47
@@ -8361,6 +8356,7 @@ add list=all_cn_ipv6 address=2a0f:6284:4c80::/43
 add list=all_cn_ipv6 address=2a0f:6284:4ca0::/44
 add list=all_cn_ipv6 address=2a0f:6284:4cc0::/43
 add list=all_cn_ipv6 address=2a0f:7304::/30
+add list=all_cn_ipv6 address=2a0f:85c1:bfe::/48
 add list=all_cn_ipv6 address=2a0f:9400:6110::/48
 add list=all_cn_ipv6 address=2a0f:a704::/30
 add list=all_cn_ipv6 address=2a10:ccc0:cc1::/48
@@ -8368,8 +8364,7 @@ add list=all_cn_ipv6 address=2a10:ccc0:cc2::/48
 add list=all_cn_ipv6 address=2a10:ccc0:ccc::/48
 add list=all_cn_ipv6 address=2a10:fa80:13::/48
 add list=all_cn_ipv6 address=2a10:fa86:c000::/34
-add list=all_cn_ipv6 address=2a12:3fc6::/47
-add list=all_cn_ipv6 address=2a12:3fc6:3::/48
+add list=all_cn_ipv6 address=2a12:3fc6::/46
 add list=all_cn_ipv6 address=2a12:3fc6:4::/48
 add list=all_cn_ipv6 address=2a12:cb41:600::/48
 add list=all_cn_ipv6 address=2a12:cb41:c00::/40
