@@ -3928,6 +3928,7 @@ add dst-address=115.182.192.0/22 action=lookup table=CT
 add dst-address=115.182.200.0/21 action=lookup table=CT
 add dst-address=115.182.208.0/20 action=lookup table=CT
 add dst-address=115.182.224.0/20 action=lookup table=CT
+add dst-address=115.182.248.0/22 action=lookup table=CT
 add dst-address=118.64.0.0/21 action=lookup table=CT
 add dst-address=118.64.248.0/21 action=lookup table=CT
 add dst-address=118.65.0.0/21 action=lookup table=CT
@@ -4162,6 +4163,7 @@ add dst-address=43.109.208.0/20 action=lookup table=CT
 add dst-address=43.109.224.0/22 action=lookup table=CT
 add dst-address=43.109.228.0/23 action=lookup table=CT
 add dst-address=43.109.232.0/21 action=lookup table=CT
+add dst-address=43.109.240.0/24 action=lookup table=CT
 add dst-address=43.109.244.0/22 action=lookup table=CT
 add dst-address=43.116.128.0/20 action=lookup table=CT
 add dst-address=43.136.0.0/13 action=lookup table=CT
@@ -4601,7 +4603,6 @@ add dst-address=103.44.80.0/22 action=lookup table=CT
 add dst-address=103.44.144.0/22 action=lookup table=CT
 add dst-address=103.44.168.0/22 action=lookup table=CT
 add dst-address=103.45.128.0/20 action=lookup table=CT
-add dst-address=103.45.144.0/24 action=lookup table=CT
 add dst-address=103.45.169.0/24 action=lookup table=CT
 add dst-address=103.45.171.0/24 action=lookup table=CT
 add dst-address=103.45.226.0/23 action=lookup table=CT
