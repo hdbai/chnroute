@@ -23,7 +23,6 @@ add list=dpbr-CT address=14.144.0.0/12
 add list=dpbr-CT address=14.208.0.0/12
 add list=dpbr-CT address=27.0.132.0/22
 add list=dpbr-CT address=27.0.204.0/22
-add list=dpbr-CT address=27.0.208.0/21
 add list=dpbr-CT address=27.16.0.0/12
 add list=dpbr-CT address=27.109.124.0/22
 add list=dpbr-CT address=27.128.0.0/15
@@ -533,7 +532,6 @@ add list=dpbr-CT address=103.203.140.0/22
 add list=dpbr-CT address=103.205.4.0/22
 add list=dpbr-CT address=103.205.188.0/22
 add list=dpbr-CT address=103.208.12.0/22
-add list=dpbr-CT address=103.208.48.0/22
 add list=dpbr-CT address=103.211.44.0/22
 add list=dpbr-CT address=103.212.4.0/22
 add list=dpbr-CT address=103.212.48.0/23
@@ -1403,7 +1401,6 @@ add list=dpbr-CT address=203.32.68.0/23
 add list=dpbr-CT address=203.32.84.0/23
 add list=dpbr-CT address=203.32.203.0/24
 add list=dpbr-CT address=203.32.204.0/23
-add list=dpbr-CT address=203.32.212.0/24
 add list=dpbr-CT address=203.33.4.0/24
 add list=dpbr-CT address=203.33.7.0/24
 add list=dpbr-CT address=203.33.21.0/24
@@ -1803,8 +1800,7 @@ add list=dpbr-CMCC address=43.240.0.0/22
 add list=dpbr-CMCC address=43.240.72.0/22
 add list=dpbr-CMCC address=43.240.156.0/22
 add list=dpbr-CMCC address=43.241.16.0/22
-add list=dpbr-CMCC address=43.241.48.0/23
-add list=dpbr-CMCC address=43.241.50.0/24
+add list=dpbr-CMCC address=43.241.48.0/22
 add list=dpbr-CMCC address=43.241.168.0/21
 add list=dpbr-CMCC address=43.241.176.0/22
 add list=dpbr-CMCC address=43.243.12.0/22
@@ -2222,7 +2218,6 @@ add list=CNIP address=27.0.130.0/23
 add list=CNIP address=27.0.132.0/22
 add list=CNIP address=27.0.160.0/21
 add list=CNIP address=27.0.204.0/22
-add list=CNIP address=27.0.208.0/21
 add list=CNIP address=27.8.0.0/13
 add list=CNIP address=27.16.0.0/12
 add list=CNIP address=27.36.0.0/14
@@ -2662,6 +2657,7 @@ add list=CNIP address=45.127.129.0/24
 add list=CNIP address=45.127.144.0/21
 add list=CNIP address=45.137.97.0/24
 add list=CNIP address=45.146.82.0/24
+add list=CNIP address=45.237.140.0/22
 add list=CNIP address=45.248.8.0/22
 add list=CNIP address=45.248.109.0/24
 add list=CNIP address=45.248.110.0/24
@@ -2954,6 +2950,7 @@ add list=CNIP address=81.173.18.0/23
 add list=CNIP address=81.173.20.0/22
 add list=CNIP address=81.173.28.0/24
 add list=CNIP address=82.22.30.0/23
+add list=CNIP address=82.22.161.0/24
 add list=CNIP address=82.38.7.0/24
 add list=CNIP address=82.108.198.0/23
 add list=CNIP address=82.109.96.0/23
@@ -3540,7 +3537,6 @@ add list=CNIP address=103.205.192.0/22
 add list=CNIP address=103.205.252.0/22
 add list=CNIP address=103.207.228.0/22
 add list=CNIP address=103.208.12.0/22
-add list=CNIP address=103.208.48.0/22
 add list=CNIP address=103.209.112.0/22
 add list=CNIP address=103.209.136.0/22
 add list=CNIP address=103.210.170.0/23
@@ -3794,6 +3790,7 @@ add list=CNIP address=107.158.37.0/24
 add list=CNIP address=109.66.22.0/23
 add list=CNIP address=109.229.216.0/24
 add list=CNIP address=109.244.0.0/16
+add list=CNIP address=109.248.171.0/24
 add list=CNIP address=110.6.0.0/15
 add list=CNIP address=110.16.0.0/14
 add list=CNIP address=110.40.0.0/24
@@ -5135,7 +5132,6 @@ add list=CNIP address=162.4.136.0/23
 add list=CNIP address=162.4.168.0/24
 add list=CNIP address=162.14.0.0/16
 add list=CNIP address=162.105.0.0/16
-add list=CNIP address=162.128.248.0/24
 add list=CNIP address=163.0.0.0/16
 add list=CNIP address=163.5.53.0/24
 add list=CNIP address=163.5.79.0/24
@@ -5168,6 +5164,7 @@ add list=CNIP address=163.181.42.0/23
 add list=CNIP address=163.181.44.0/22
 add list=CNIP address=163.181.48.0/21
 add list=CNIP address=163.181.56.0/24
+add list=CNIP address=163.181.58.0/24
 add list=CNIP address=163.181.60.0/23
 add list=CNIP address=163.181.63.0/24
 add list=CNIP address=163.181.67.0/24
@@ -5582,7 +5579,6 @@ add list=CNIP address=203.32.68.0/23
 add list=CNIP address=203.32.84.0/23
 add list=CNIP address=203.32.203.0/24
 add list=CNIP address=203.32.204.0/23
-add list=CNIP address=203.32.212.0/24
 add list=CNIP address=203.33.4.0/24
 add list=CNIP address=203.33.7.0/24
 add list=CNIP address=203.33.21.0/24
@@ -7235,11 +7231,11 @@ add list=all_cn_ipv6 address=2406:840:c60::/48
 add list=all_cn_ipv6 address=2406:840:c68::/48
 add list=all_cn_ipv6 address=2406:840:cb8::/48
 add list=all_cn_ipv6 address=2406:840:cc2::/48
-add list=all_cn_ipv6 address=2406:840:1001::/48
+add list=all_cn_ipv6 address=2406:840:1000::/47
 add list=all_cn_ipv6 address=2406:840:1800::/48
 add list=all_cn_ipv6 address=2406:840:2380::/48
 add list=all_cn_ipv6 address=2406:840:2800::/48
-add list=all_cn_ipv6 address=2406:840:2881::/48
+add list=all_cn_ipv6 address=2406:840:2880::/47
 add list=all_cn_ipv6 address=2406:840:3800::/48
 add list=all_cn_ipv6 address=2406:840:4100::/47
 add list=all_cn_ipv6 address=2406:840:43e0::/47
@@ -7673,6 +7669,7 @@ add list=all_cn_ipv6 address=2408:840d:240::/43
 add list=all_cn_ipv6 address=2408:840d:400::/42
 add list=all_cn_ipv6 address=2408:840d:440::/43
 add list=all_cn_ipv6 address=2408:840d:600::/42
+add list=all_cn_ipv6 address=2408:840d:640::/43
 add list=all_cn_ipv6 address=2408:840d:d00::/42
 add list=all_cn_ipv6 address=2408:840d:d40::/43
 add list=all_cn_ipv6 address=2408:840d:f00::/42
@@ -7680,6 +7677,7 @@ add list=all_cn_ipv6 address=2408:840d:f40::/43
 add list=all_cn_ipv6 address=2408:840d:1100::/42
 add list=all_cn_ipv6 address=2408:840d:1140::/43
 add list=all_cn_ipv6 address=2408:840d:1300::/42
+add list=all_cn_ipv6 address=2408:840d:1340::/43
 add list=all_cn_ipv6 address=2408:840d:1a00::/42
 add list=all_cn_ipv6 address=2408:840d:1a40::/43
 add list=all_cn_ipv6 address=2408:840d:1c00::/42
@@ -7687,6 +7685,7 @@ add list=all_cn_ipv6 address=2408:840d:1c40::/43
 add list=all_cn_ipv6 address=2408:840d:1e00::/42
 add list=all_cn_ipv6 address=2408:840d:1e40::/43
 add list=all_cn_ipv6 address=2408:840d:2000::/42
+add list=all_cn_ipv6 address=2408:840d:2040::/43
 add list=all_cn_ipv6 address=2408:840d:2700::/42
 add list=all_cn_ipv6 address=2408:840d:2740::/43
 add list=all_cn_ipv6 address=2408:840d:2900::/42
@@ -7694,6 +7693,7 @@ add list=all_cn_ipv6 address=2408:840d:2940::/43
 add list=all_cn_ipv6 address=2408:840d:2b00::/42
 add list=all_cn_ipv6 address=2408:840d:2b40::/43
 add list=all_cn_ipv6 address=2408:840d:2d00::/42
+add list=all_cn_ipv6 address=2408:840d:2d40::/43
 add list=all_cn_ipv6 address=2408:840d:3400::/42
 add list=all_cn_ipv6 address=2408:840d:3440::/43
 add list=all_cn_ipv6 address=2408:840d:3600::/42
@@ -7701,6 +7701,7 @@ add list=all_cn_ipv6 address=2408:840d:3640::/43
 add list=all_cn_ipv6 address=2408:840d:3800::/42
 add list=all_cn_ipv6 address=2408:840d:3840::/43
 add list=all_cn_ipv6 address=2408:840d:3a00::/42
+add list=all_cn_ipv6 address=2408:840d:3a40::/43
 add list=all_cn_ipv6 address=2408:840d:4e00::/42
 add list=all_cn_ipv6 address=2408:840d:4e40::/43
 add list=all_cn_ipv6 address=2408:840d:5000::/42
@@ -7708,6 +7709,7 @@ add list=all_cn_ipv6 address=2408:840d:5040::/43
 add list=all_cn_ipv6 address=2408:840d:5200::/42
 add list=all_cn_ipv6 address=2408:840d:5240::/43
 add list=all_cn_ipv6 address=2408:840d:5400::/42
+add list=all_cn_ipv6 address=2408:840d:5440::/43
 add list=all_cn_ipv6 address=2408:840d:5b00::/42
 add list=all_cn_ipv6 address=2408:840d:5b40::/43
 add list=all_cn_ipv6 address=2408:840d:5d00::/42
@@ -7715,6 +7717,7 @@ add list=all_cn_ipv6 address=2408:840d:5d40::/43
 add list=all_cn_ipv6 address=2408:840d:5f00::/42
 add list=all_cn_ipv6 address=2408:840d:5f40::/43
 add list=all_cn_ipv6 address=2408:840d:6100::/42
+add list=all_cn_ipv6 address=2408:840d:6140::/43
 add list=all_cn_ipv6 address=2408:840d:6800::/42
 add list=all_cn_ipv6 address=2408:840d:6840::/43
 add list=all_cn_ipv6 address=2408:840d:6a00::/42
@@ -7722,6 +7725,7 @@ add list=all_cn_ipv6 address=2408:840d:6a40::/43
 add list=all_cn_ipv6 address=2408:840d:6c00::/42
 add list=all_cn_ipv6 address=2408:840d:6c40::/43
 add list=all_cn_ipv6 address=2408:840d:6e00::/42
+add list=all_cn_ipv6 address=2408:840d:6e40::/43
 add list=all_cn_ipv6 address=2408:840d:7500::/42
 add list=all_cn_ipv6 address=2408:840d:7540::/43
 add list=all_cn_ipv6 address=2408:840d:7700::/42
@@ -7729,6 +7733,7 @@ add list=all_cn_ipv6 address=2408:840d:7740::/43
 add list=all_cn_ipv6 address=2408:840d:7900::/42
 add list=all_cn_ipv6 address=2408:840d:7940::/43
 add list=all_cn_ipv6 address=2408:840d:7b00::/42
+add list=all_cn_ipv6 address=2408:840d:7b40::/43
 add list=all_cn_ipv6 address=2408:840d:8200::/42
 add list=all_cn_ipv6 address=2408:840d:8240::/43
 add list=all_cn_ipv6 address=2408:840d:8400::/42
@@ -7736,6 +7741,7 @@ add list=all_cn_ipv6 address=2408:840d:8440::/43
 add list=all_cn_ipv6 address=2408:840d:8600::/42
 add list=all_cn_ipv6 address=2408:840d:8640::/43
 add list=all_cn_ipv6 address=2408:840d:8800::/42
+add list=all_cn_ipv6 address=2408:840d:8840::/43
 add list=all_cn_ipv6 address=2408:840d:8f00::/42
 add list=all_cn_ipv6 address=2408:840d:8f40::/43
 add list=all_cn_ipv6 address=2408:840d:9100::/42
@@ -7743,6 +7749,7 @@ add list=all_cn_ipv6 address=2408:840d:9140::/43
 add list=all_cn_ipv6 address=2408:840d:9300::/42
 add list=all_cn_ipv6 address=2408:840d:9340::/43
 add list=all_cn_ipv6 address=2408:840d:9500::/42
+add list=all_cn_ipv6 address=2408:840d:9540::/43
 add list=all_cn_ipv6 address=2408:840d:9c00::/42
 add list=all_cn_ipv6 address=2408:840d:9c40::/43
 add list=all_cn_ipv6 address=2408:840d:9e00::/42
@@ -7750,6 +7757,7 @@ add list=all_cn_ipv6 address=2408:840d:9e40::/43
 add list=all_cn_ipv6 address=2408:840d:a000::/42
 add list=all_cn_ipv6 address=2408:840d:a040::/43
 add list=all_cn_ipv6 address=2408:840d:a200::/42
+add list=all_cn_ipv6 address=2408:840d:a240::/43
 add list=all_cn_ipv6 address=2408:840d:a900::/42
 add list=all_cn_ipv6 address=2408:840d:a940::/43
 add list=all_cn_ipv6 address=2408:840d:ab00::/42
@@ -7757,6 +7765,7 @@ add list=all_cn_ipv6 address=2408:840d:ab40::/43
 add list=all_cn_ipv6 address=2408:840d:ad00::/42
 add list=all_cn_ipv6 address=2408:840d:ad40::/43
 add list=all_cn_ipv6 address=2408:840d:af00::/42
+add list=all_cn_ipv6 address=2408:840d:af40::/43
 add list=all_cn_ipv6 address=2408:840d:b600::/42
 add list=all_cn_ipv6 address=2408:840d:b640::/43
 add list=all_cn_ipv6 address=2408:840d:b800::/42
@@ -7764,6 +7773,7 @@ add list=all_cn_ipv6 address=2408:840d:b840::/43
 add list=all_cn_ipv6 address=2408:840d:ba00::/42
 add list=all_cn_ipv6 address=2408:840d:ba40::/43
 add list=all_cn_ipv6 address=2408:840d:bc00::/42
+add list=all_cn_ipv6 address=2408:840d:bc40::/43
 add list=all_cn_ipv6 address=2408:840d:c300::/42
 add list=all_cn_ipv6 address=2408:840d:c340::/43
 add list=all_cn_ipv6 address=2408:840d:c500::/42
@@ -7771,6 +7781,7 @@ add list=all_cn_ipv6 address=2408:840d:c540::/43
 add list=all_cn_ipv6 address=2408:840d:c700::/42
 add list=all_cn_ipv6 address=2408:840d:c740::/43
 add list=all_cn_ipv6 address=2408:840d:c900::/42
+add list=all_cn_ipv6 address=2408:840d:c940::/43
 add list=all_cn_ipv6 address=2408:840d:d000::/42
 add list=all_cn_ipv6 address=2408:840d:d040::/43
 add list=all_cn_ipv6 address=2408:840d:d200::/42
@@ -7778,6 +7789,7 @@ add list=all_cn_ipv6 address=2408:840d:d240::/43
 add list=all_cn_ipv6 address=2408:840d:d400::/42
 add list=all_cn_ipv6 address=2408:840d:d440::/43
 add list=all_cn_ipv6 address=2408:840d:d600::/42
+add list=all_cn_ipv6 address=2408:840d:d640::/43
 add list=all_cn_ipv6 address=2408:840d:dd00::/42
 add list=all_cn_ipv6 address=2408:840d:dd40::/43
 add list=all_cn_ipv6 address=2408:840d:de00::/42
@@ -8092,16 +8104,7 @@ add list=all_cn_ipv6 address=240a:a040::/26
 add list=all_cn_ipv6 address=240a:a080::/25
 add list=all_cn_ipv6 address=240a:a100::/24
 add list=all_cn_ipv6 address=240a:a200::/23
-add list=all_cn_ipv6 address=240a:a400::/25
-add list=all_cn_ipv6 address=240a:a480::/30
-add list=all_cn_ipv6 address=240a:a484::/32
-add list=all_cn_ipv6 address=240a:a486::/31
-add list=all_cn_ipv6 address=240a:a488::/29
-add list=all_cn_ipv6 address=240a:a490::/28
-add list=all_cn_ipv6 address=240a:a4a0::/27
-add list=all_cn_ipv6 address=240a:a4c0::/26
-add list=all_cn_ipv6 address=240a:a500::/24
-add list=all_cn_ipv6 address=240a:a600::/23
+add list=all_cn_ipv6 address=240a:a400::/22
 add list=all_cn_ipv6 address=240a:a800::/31
 add list=all_cn_ipv6 address=240a:a804::/31
 add list=all_cn_ipv6 address=240a:a807::/32
@@ -8301,8 +8304,7 @@ add list=all_cn_ipv6 address=2a0f:1cc5:6c0::/42
 add list=all_cn_ipv6 address=2a0f:1cc5:d00::/48
 add list=all_cn_ipv6 address=2a0f:1cc5:f00::/45
 add list=all_cn_ipv6 address=2a0f:1cc5:f08::/47
-add list=all_cn_ipv6 address=2a0f:1cc5:f10::/47
-add list=all_cn_ipv6 address=2a0f:1cc5:f12::/48
+add list=all_cn_ipv6 address=2a0f:1cc5:f10::/46
 add list=all_cn_ipv6 address=2a0f:1cc5:f14::/48
 add list=all_cn_ipv6 address=2a0f:1cc5:fff::/48
 add list=all_cn_ipv6 address=2a0f:1cc5:1600::/44
@@ -8432,6 +8434,7 @@ add list=all_cn_ipv6 address=2a14:7580:e140::/43
 add list=all_cn_ipv6 address=2a14:7580:ff64::/48
 add list=all_cn_ipv6 address=2a14:7580:ffee::/48
 add list=all_cn_ipv6 address=2a14:7580:fff3::/48
+add list=all_cn_ipv6 address=2a14:7581:a601::/48
 add list=all_cn_ipv6 address=2a14:7583:8f10::/47
 add list=all_cn_ipv6 address=2a14:7583:8f20::/47
 add list=all_cn_ipv6 address=2a14:7583:8f23::/48
